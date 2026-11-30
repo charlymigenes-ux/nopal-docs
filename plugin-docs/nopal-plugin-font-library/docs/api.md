@@ -1,7 +1,7 @@
 ---
 title: Texto para fabricación: API
 status: draft
-verified_against: "nopal-plugin-font-library@6bdbb0b (0.5.1) · nopal@b9aa473"
+verified_against: "nopal-plugin-font-library@6bdbb0b (0.5.1) · nopal@69ffbe1"
 generated: true
 ---
 

@@ -4,16 +4,16 @@ sidebar_label: Core REST API
 audience: reference
 type: reference
 status: implemented
-verified_against: "nopal@b9aa473 (2026-10-22)"
+verified_against: "nopal@69ffbe1 (2026-11-30)"
 generated: true
-source_commit: "b9aa473"
+source_commit: "69ffbe1"
 ---
 
 # Core REST API
 
 :::note
 This page is **generated** automatically. Do not edit it by hand: fix the source and regenerate.
-Verified against `nopal@b9aa473` (2026-10-22).
+Verified against `nopal@69ffbe1` (2026-11-30).
 :::
 
 Inventory of NOPAL's routes obtained by **static analysis** of the code (`@router.*` decorators and access dependencies). NOPAL is not run. The access shown is the one declared on the route; a role check inside a function body is not detected.
@@ -32,9 +32,9 @@ Inventory of NOPAL's routes obtained by **static analysis** of the code (`@route
 | Access | Routes |
 |---|---:|
 | Public | 5 |
-| Session (admin or operator) | 161 |
+| Session (admin or operator) | 164 |
 | Admin only | 60 |
-| **Total** | **226** |
+| **Total** | **229** |
 
 
 ## NOPAL Intelligence (AI)
@@ -84,7 +84,7 @@ Inventory of NOPAL's routes obtained by **static analysis** of the code (`@route
 | GET | `/api/auth/users` | Admin only | — | — |
 | POST | `/api/auth/users` | Admin only | — | — |
 | POST | `/api/auth/users/remove` | Admin only | — | — |
-| POST | `/api/auth/users/update` | Admin only | — | Cambia el rol y/o resetea la contraseña de un usuario existente — usado desde Configuración &gt; Usuarios. |
+| POST | `/api/auth/users/update` | Admin only | — | Edita el nombre, el rol y/o la contraseña de un usuario existente — usado desde Configuración &gt; Usuarios. Nadie cambia su propio rol: otra… |
 
 
 ## Bambu Lab printers
@@ -196,11 +196,12 @@ Inventory of NOPAL's routes obtained by **static analysis** of the code (`@route
 
 ## jobs.py
 
-`backend/api/jobs.py` · 5 routes
+`backend/api/jobs.py` · 6 routes
 
 | Method | Route | Access | Policy | Description |
 |---|---|---|---|---|
 | GET | `/api/jobs/deletions` | Admin only | — | Registro de control: los trabajos dados de baja, con quién, cuándo y por qué. |
+| GET | `/api/jobs/file-source` | Session (admin or operator) | — | Dónde está en la Biblioteca el archivo de un trabajo en curso (por nombre), para dibujar su vista previa en el popup. 404 si el trabajo vin… |
 | GET | `/api/jobs/history` | Session (admin or operator) | — | — |
 | POST | `/api/jobs/history/delete` | Admin only | — | — |
 | GET | `/api/jobs/history/export` | Session (admin or operator) | — | Resumen de la lista que se está viendo (mismos filtros), en XML o PDF. |
@@ -380,7 +381,7 @@ Inventory of NOPAL's routes obtained by **static analysis** of the code (`@route
 
 ## Klipper / Moonraker printers
 
-`backend/api/printers.py` · 20 routes
+`backend/api/printers.py` · 22 routes
 
 | Method | Route | Access | Policy | Description |
 |---|---|---|---|---|
@@ -390,6 +391,7 @@ Inventory of NOPAL's routes obtained by **static analysis** of the code (`@route
 | GET | `/api/printers/{port}/config-files/content` | Session (admin or operator) | — | — |
 | POST | `/api/printers/{port}/config-files/content` | Session (admin or operator) | `PRINTER_CONFIG` | — |
 | POST | `/api/printers/{port}/firmware-restart` | Session (admin or operator) | `FIRMWARE_RESTART` | Reinicia el firmware del MCU (equivalente a FIRMWARE_RESTART). |
+| GET | `/api/printers/{port}/job-file` | Session (admin or operator) | — | G-code de un trabajo en curso leído de la propia impresora, para dibujar su vista previa cuando el archivo no está en la biblioteca de NOPA… |
 | POST | `/api/printers/{port}/pause` | Session (admin or operator) | — | — |
 | GET | `/api/printers/{port}/queue` | Session (admin or operator) | — | — |
 | DELETE | `/api/printers/{port}/queue/{job_id}` | Session (admin or operator) | — | — |
@@ -398,6 +400,7 @@ Inventory of NOPAL's routes obtained by **static analysis** of the code (`@route
 | POST | `/api/printers/{port}/resume` | Session (admin or operator) | — | — |
 | POST | `/api/printers/{port}/send` | Session (admin or operator) | — | Sube un archivo de la biblioteca de NOPAL al firmware y lo imprime de inmediato o lo agrega a la cola nativa de Moonraker. |
 | GET | `/api/printers/{printer_name}/status` | Session (admin or operator) | — | Obtener estado de una impresora específica |
+| GET | `/api/printers/files-index` | Session (admin or operator) | — | Qué archivos G-code hay ya en las impresoras (Moonraker/Mainsail), por nombre. |
 | GET | `/api/printers/queue/count` | Session (admin or operator) | — | Total de trabajos esperando turno entre todas las impresoras — para el badge del sidebar. |
 | GET | `/api/printers/recent-files` | Session (admin or operator) | — | Últimos 3 archivos impresos en cada impresora detectada |
 | GET | `/api/printers/schedule` | Session (admin or operator) | — | — |

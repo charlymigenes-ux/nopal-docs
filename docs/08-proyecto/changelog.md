@@ -4,7 +4,7 @@ sidebar_label: Historial de cambios
 audience: reference
 type: reference
 status: implemented
-verified_against: "nopal@b9aa473 (2026-10-22)"
+verified_against: "nopal@69ffbe1 (2026-11-30)"
 generated: true
 sidebar_position: 2
 ---
@@ -15,13 +15,13 @@ sidebar_position: 2
 Página **generada** desde el historial de git de `nopal`. No la edites a mano.
 :::
 
-Agrupa los mensajes de commit (257 cambios, hasta `b9aa473`, 2026-10-22) por versión y tipo. **No es un changelog curado**: los textos son los de los commits, en el idioma en que se escribieron. NOPAL aún no publica versiones etiquetadas (ver [versionado](./versionado-y-soporte.md)).
+Agrupa los mensajes de commit (270 cambios, hasta `69ffbe1`, 2026-11-30) por versión y tipo. **No es un changelog curado**: los textos son los de los commits, en el idioma en que se escribieron. NOPAL aún no publica versiones etiquetadas (ver [versionado](./versionado-y-soporte.md)).
 
 Se omiten 12 cambios de componentes cuya documentación está diferida.
 
-## 1.2.0-alpha.1 — Sin publicar (2026-07-15 → 2026-10-22, 230)
+## 1.2.0-alpha.1 — Sin publicar (2026-07-15 → 2026-11-30, 243)
 
-### Añadido (110)
+### Añadido (116)
 
 **ai**
 
@@ -41,6 +41,7 @@ Se omiten 12 cambios de componentes cuya documentación está diferida.
 
 **auth**
 
+- renombrar usuarios; nadie cambia su propio rol ni elimina su cuenta (`d79c427`, 2026-11-10)
 - hide admin settings from operators and make discovery admin-only (`4a0ebc5`, 2026-10-07)
 - stable machine identity (`e7629a3`, 2026-10-04)
 - enforce authorization for AI actions and plugin tools (`fca61d7`, 2026-10-03)
@@ -129,8 +130,18 @@ Se omiten 12 cambios de componentes cuya documentación está diferida.
 - optional on_startup/on_shutdown hooks for plugins (`3f5ec1a`, 2026-10-11)
 - honor python_requires from plugin manifest and catalog (`1f37a32`, 2026-10-05)
 
+**sitio**
+
+- rediseno calido del inicio y Colabora, con ingles y tema oscuro (`2ad8cbf`, 2026-11-30)
+
+**trabajos**
+
+- ubicar el archivo de un trabajo en curso y distinguir origen NOPAL/Moonraker (`8a5ba1f`, 2026-11-06)
+
 **ui**
 
+- renombrar usuarios y bloquear rol/borrado propio en Configuración (`6ad0614`, 2026-11-10)
+- soltar archivos global, lista de trabajos, popup de trabajo, biblioteca 3D y ajustes (`1f262c0`, 2026-11-06)
 - Panel de Control, detalle de impresoras y CNC con nuevo acabado (`a9e357c`, 2026-10-17)
 - move Marlin printers to the unified device card with camera (`49e5f7e`, 2026-10-07)
 - la ficha muestra el carrete real y pierde el menú de puntos (`9864415`, 2026-08-13)
@@ -143,6 +154,10 @@ Se omiten 12 cambios de componentes cuya documentación está diferida.
 - tema Modo IA en el selector, con sus 3 fondos, y paleta corregida (`6011704`, 2026-08-12)
 - logotipo NOPAL Intelligence y ajustes de tarjeta en modo IA (`4ccd1ec`, 2026-08-12)
 - modo IA — paleta propia y elementos exclusivos (`7a23007`, 2026-08-12)
+
+**visor**
+
+- visor 3D de trabajos y biblioteca con cámara orbital, luz y sombras (`2c125b1`, 2026-11-06)
 
 **General**
 
@@ -193,7 +208,7 @@ Se omiten 12 cambios de componentes cuya documentación está diferida.
 - redesign G-code file library (`dfeb0f1`, 2026-07-16)
 - make system updates machine-safe (`ab40aeb`, 2026-07-16)
 
-### Corregido (61)
+### Corregido (62)
 
 **ai**
 
@@ -224,6 +239,7 @@ Se omiten 12 cambios de componentes cuya documentación está diferida.
 
 **laser**
 
+- vigilancia del WebSocket de placas FluidNC sin cierre de socket (`c919c48`, 2026-11-10)
 - "Encender láser" dispara de verdad en modo láser ($32=1) (`c22bedb`, 2026-10-22)
 - track SD and external jobs reliably (`86f3e4c`, 2026-10-05)
 
@@ -326,10 +342,15 @@ Se omiten 12 cambios de componentes cuya documentación está diferida.
 - sincroniza README.es.md con el README.md en inglés (`c904430`, 2026-07-30)
 - documentar firmware de segmentos LED (`27ece7a`, 2026-07-21)
 
-### CI y pruebas (7)
+### CI y pruebas (9)
+
+**laser**
+
+- quita la carrera con el sondeo '?' en la prueba del listener único (`d5751d8`, 2026-11-10)
 
 **General**
 
+- fijar las pruebas en ubuntu-24.04 para conservar Python 3.9 (`01443d4`, 2026-11-30)
 - install ffmpeg for plugins-compat and treat it as an environment tool (`acbe3e3`, 2026-10-05)
 - watch plugin compatibility with Python 3.9 (`7397956`, 2026-10-05)
 - test Python 3.9 compatibility (`b0678bb`, 2026-10-05)
@@ -338,13 +359,17 @@ Se omiten 12 cambios de componentes cuya documentación está diferida.
 - align auth fixtures with production roles (`614d320`, 2026-10-03)
 - run pytest in GitHub Actions (`247efab`, 2026-10-03)
 
-### Mantenimiento (16)
+### Mantenimiento (17)
 
 **i18n**
 
 - completar de/fr/pt-BR con las claves nuevas y corregir traducciones y voseo (`fc37efe`, 2026-10-17)
 - regenerate de/fr/pt-BR for help center and Marlin card (`6a6ef0b`, 2026-10-07)
 - regenerate de/fr/pt-BR language packs (`67abd94`, 2026-10-05)
+
+**mcp**
+
+- CodeGraph indexa archivos de hasta 10 MiB (`810bee8`, 2026-10-29)
 
 **General**
 
@@ -362,10 +387,13 @@ Se omiten 12 cambios de componentes cuya documentación está diferida.
 - sube Matriz LED a v0.2.0 en el catálogo de plugins (`c175ea5`, 2026-08-02)
 - begin 1.2.0 alpha cycle (`2d2856e`, 2026-07-16)
 
-### Otros (15)
+### Otros (18)
 
 **General**
 
+- i18n: regenera pt-BR, fr y de (claves de usuarios y atrasadas); caché v9 (`546de48`, 2026-11-10)
+- Catálogo: Control por voz 0.1.1 (`3159754`, 2026-11-10)
+- Catálogo: añade el plugin Control por voz (`759614a`, 2026-11-10)
 - web: tarjeta destacada con la documentación oficial (ES/EN) (`cea07f1`, 2026-10-17)
 - avance en ai_actions (NOPAL Intelligence) (`4f45104`, 2026-08-28)
 - frontend: redisenar NOPAL Intelligence alrededor del nucleo IA (`a81f1a6`, 2026-08-26)
