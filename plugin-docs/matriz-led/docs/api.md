@@ -1,7 +1,7 @@
 ---
 title: Matriz LED: API
 status: draft
-verified_against: "matriz-led@bd7e521 (0.10.0) · nopal@69ffbe1"
+verified_against: "matriz-led@bd7e521 (0.10.0) · nopal@93ee2d1"
 generated: true
 ---
 

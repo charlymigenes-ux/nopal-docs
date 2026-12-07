@@ -4,7 +4,7 @@ sidebar_label: Cotizador
 audience: user
 type: reference
 status: implemented
-verified_against: "nopal@69ffbe1; nopal-plugin-cotizador@cb06264"
+verified_against: "nopal@93ee2d1; nopal-plugin-cotizador@cb06264"
 generated: true
 plugin_id: cotizador
 plugin_version: "1.1.0"
@@ -14,7 +14,7 @@ plugin_version: "1.1.0"
 
 :::note
 Página **generada** automáticamente. No la edites a mano: corrige la fuente y vuelve a generar.
-Fuentes: `nopal-plugin.json`, código del plugin y `plugin_catalog.json` (`nopal-plugin-cotizador@cb06264`, `nopal@69ffbe1`).
+Fuentes: `nopal-plugin.json`, código del plugin y `plugin_catalog.json` (`nopal-plugin-cotizador@cb06264`, `nopal@93ee2d1`).
 :::
 
 Calcula el costo estimado de trabajos de impresión 3D, láser o CNC y genera cotizaciones listas para enviar.

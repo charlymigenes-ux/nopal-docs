@@ -4,7 +4,7 @@ sidebar_label: Texto para fabricación
 audience: user
 type: reference
 status: implemented
-verified_against: "nopal@69ffbe1; nopal-plugin-font-library@6bdbb0b"
+verified_against: "nopal@93ee2d1; nopal-plugin-font-library@6bdbb0b"
 generated: true
 plugin_id: font-library
 plugin_version: "0.5.1"
@@ -14,7 +14,7 @@ plugin_version: "0.5.1"
 
 :::note
 Página **generada** automáticamente. No la edites a mano: corrige la fuente y vuelve a generar.
-Fuentes: `nopal-plugin.json`, código del plugin y `plugin_catalog.json` (`nopal-plugin-font-library@6bdbb0b`, `nopal@69ffbe1`).
+Fuentes: `nopal-plugin.json`, código del plugin y `plugin_catalog.json` (`nopal-plugin-font-library@6bdbb0b`, `nopal@93ee2d1`).
 :::
 
 Crea texto con medidas físicas, valida su fabricación y agrégalo como trayectos editables a un proyecto NOPAL.

@@ -4,7 +4,7 @@ sidebar_label: API REST del core
 audience: reference
 type: reference
 status: implemented
-verified_against: "nopal@69ffbe1 (2026-11-30)"
+verified_against: "nopal@93ee2d1 (2026-12-07)"
 generated: true
 ---
 
@@ -12,7 +12,7 @@ generated: true
 
 :::note
 Página **generada** automáticamente. No la edites a mano: corrige la fuente y vuelve a generar.
-Verificado contra `nopal@69ffbe1` (2026-11-30).
+Verificado contra `nopal@93ee2d1` (2026-12-07).
 :::
 
 Inventario de las rutas de NOPAL obtenido por **análisis estático** del código (decoradores `@router.*` y dependencias de acceso). No se ejecuta NOPAL. El acceso mostrado es el declarado en la ruta; una comprobación de rol dentro del cuerpo de una función no se detecta.

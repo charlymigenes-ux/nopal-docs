@@ -4,7 +4,7 @@ sidebar_label: Matriz de plugins
 audience: reference
 type: reference
 status: implemented
-verified_against: "nopal@69ffbe1 (2026-11-30)"
+verified_against: "nopal@93ee2d1 (2026-12-07)"
 generated: true
 sidebar_position: 1
 ---
@@ -13,7 +13,7 @@ sidebar_position: 1
 
 :::note
 Página **generada** automáticamente. No la edites a mano: corrige la fuente y vuelve a generar.
-Verificado contra `nopal@69ffbe1` (2026-11-30).
+Verificado contra `nopal@93ee2d1` (2026-12-07).
 :::
 
 Plugins oficiales, con los datos de su manifiesto `nopal-plugin.json`.

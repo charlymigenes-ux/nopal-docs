@@ -4,16 +4,16 @@ sidebar_label: Core REST API
 audience: reference
 type: reference
 status: implemented
-verified_against: "nopal@69ffbe1 (2026-11-30)"
+verified_against: "nopal@93ee2d1 (2026-12-07)"
 generated: true
-source_commit: "69ffbe1"
+source_commit: "93ee2d1"
 ---
 
 # Core REST API
 
 :::note
 This page is **generated** automatically. Do not edit it by hand: fix the source and regenerate.
-Verified against `nopal@69ffbe1` (2026-11-30).
+Verified against `nopal@93ee2d1` (2026-12-07).
 :::
 
 Inventory of NOPAL's routes obtained by **static analysis** of the code (`@router.*` decorators and access dependencies). NOPAL is not run. The access shown is the one declared on the route; a role check inside a function body is not detected.

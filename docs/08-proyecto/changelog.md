@@ -4,7 +4,7 @@ sidebar_label: Historial de cambios
 audience: reference
 type: reference
 status: implemented
-verified_against: "nopal@69ffbe1 (2026-11-30)"
+verified_against: "nopal@93ee2d1 (2026-12-07)"
 generated: true
 sidebar_position: 2
 ---
@@ -15,11 +15,11 @@ sidebar_position: 2
 Página **generada** desde el historial de git de `nopal`. No la edites a mano.
 :::
 
-Agrupa los mensajes de commit (270 cambios, hasta `69ffbe1`, 2026-11-30) por versión y tipo. **No es un changelog curado**: los textos son los de los commits, en el idioma en que se escribieron. NOPAL aún no publica versiones etiquetadas (ver [versionado](./versionado-y-soporte.md)).
+Agrupa los mensajes de commit (281 cambios, hasta `93ee2d1`, 2026-12-07) por versión y tipo. **No es un changelog curado**: los textos son los de los commits, en el idioma en que se escribieron. NOPAL aún no publica versiones etiquetadas (ver [versionado](./versionado-y-soporte.md)).
 
 Se omiten 12 cambios de componentes cuya documentación está diferida.
 
-## 1.2.0-alpha.1 — Sin publicar (2026-07-15 → 2026-11-30, 243)
+## 1.2.0-alpha.1 — Sin publicar (2026-07-15 → 2026-12-07, 254)
 
 ### Añadido (116)
 
@@ -208,10 +208,11 @@ Se omiten 12 cambios de componentes cuya documentación está diferida.
 - redesign G-code file library (`dfeb0f1`, 2026-07-16)
 - make system updates machine-safe (`ab40aeb`, 2026-07-16)
 
-### Corregido (62)
+### Corregido (64)
 
 **ai**
 
+- no reutilizar la clave guardada al probar otra IA (`fb53df5`, 2026-12-04)
 - "carrete"/"bobina" faltaban en NON_CORE_HINTS del router (`0428b19`, 2026-08-13)
 - las preguntas rápidas se borraban al guardar la IA, y hueco del panel (`a4f62a8`, 2026-08-12)
 - interruptor de acciones en la interfaz, escenas y guardado de preguntas (`5873e91`, 2026-08-12)
@@ -242,6 +243,10 @@ Se omiten 12 cambios de componentes cuya documentación está diferida.
 - vigilancia del WebSocket de placas FluidNC sin cierre de socket (`c919c48`, 2026-11-10)
 - "Encender láser" dispara de verdad en modo láser ($32=1) (`c22bedb`, 2026-10-22)
 - track SD and external jobs reliably (`86f3e4c`, 2026-10-05)
+
+**mantenimiento**
+
+- reintentos con espera exponencial para no agotar la cuota (`24af12f`, 2026-12-04)
 
 **security**
 
@@ -319,7 +324,7 @@ Se omiten 12 cambios de componentes cuya documentación está diferida.
 - center printer MCU metrics (`481227f`, 2026-07-16)
 - refresh light theme palette (`ee1fea2`, 2026-07-16)
 
-### Documentación (15)
+### Documentación (16)
 
 **firmware**
 
@@ -327,6 +332,7 @@ Se omiten 12 cambios de componentes cuya documentación está diferida.
 
 **General**
 
+- Marlin ya migrada a la ficha unificada (.dev-card) (`5d39204`, 2026-12-04)
 - AGENTS.md solo con lo tecnico; las notas personales salen del repo (`6981439`, 2026-10-19)
 - correct minimum Python version to 3.9 (`358998a`, 2026-10-05)
 - mark last-admin protection implemented (`d31a010`, 2026-10-03)
@@ -387,10 +393,18 @@ Se omiten 12 cambios de componentes cuya documentación está diferida.
 - sube Matriz LED a v0.2.0 en el catálogo de plugins (`c175ea5`, 2026-08-02)
 - begin 1.2.0 alpha cycle (`2d2856e`, 2026-07-16)
 
-### Otros (18)
+### Otros (26)
 
 **General**
 
+- Separate site/brand docs into nopal-site; remove internal docs from distribution (`b1b8597`, 2026-12-07)
+- Re-add custom domain nopal.world to trigger HTTPS issuance (`fd98952`, 2026-12-02)
+- Remove custom domain to reset stuck HTTPS provisioning (`6473297`, 2026-12-02)
+- Point hreflang alternates to nopal.world custom domain (`535750a`, 2026-12-02)
+- Add custom domain nopal.world for GitHub Pages (`4bc76a9`, 2026-12-02)
+- Sitio: el inicio anuncia los 5 idiomas de la interfaz (`c6549c6`, 2026-12-01)
+- Sitio: contador de visitas sin cookies (`122e95e`, 2026-11-30)
+- Sitio: compatibilidad confirmada y firmware M+X (`fb5b0bc`, 2026-11-30)
 - i18n: regenera pt-BR, fr y de (claves de usuarios y atrasadas); caché v9 (`546de48`, 2026-11-10)
 - Catálogo: Control por voz 0.1.1 (`3159754`, 2026-11-10)
 - Catálogo: añade el plugin Control por voz (`759614a`, 2026-11-10)

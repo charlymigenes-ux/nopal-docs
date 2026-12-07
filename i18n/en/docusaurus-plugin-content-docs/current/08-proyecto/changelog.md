@@ -4,10 +4,10 @@ sidebar_label: Change history
 audience: reference
 type: reference
 status: implemented
-verified_against: "nopal@69ffbe1 (2026-11-30)"
+verified_against: "nopal@93ee2d1 (2026-12-07)"
 generated: true
 sidebar_position: 2
-source_commit: "69ffbe1"
+source_commit: "93ee2d1"
 ---
 
 # Change history
@@ -16,11 +16,11 @@ source_commit: "69ffbe1"
 This page is **generated** from `nopal`'s git history. Do not edit it by hand.
 :::
 
-Groups the commit messages (270 changes, up to `69ffbe1`, 2026-11-30) by version and type. **It is not a curated changelog**: the texts are the commits' own, in the language they were written in. NOPAL does not publish tagged releases yet (see [versioning](./versionado-y-soporte.md)).
+Groups the commit messages (281 changes, up to `93ee2d1`, 2026-12-07) by version and type. **It is not a curated changelog**: the texts are the commits' own, in the language they were written in. NOPAL does not publish tagged releases yet (see [versioning](./versionado-y-soporte.md)).
 
 12 changes to components whose documentation is deferred are omitted.
 
-## 1.2.0-alpha.1 — Unreleased (2026-07-15 → 2026-11-30, 243)
+## 1.2.0-alpha.1 — Unreleased (2026-07-15 → 2026-12-07, 254)
 
 ### Added (116)
 
@@ -209,10 +209,11 @@ Groups the commit messages (270 changes, up to `69ffbe1`, 2026-11-30) by version
 - redesign G-code file library (`dfeb0f1`, 2026-07-16)
 - make system updates machine-safe (`ab40aeb`, 2026-07-16)
 
-### Fixed (62)
+### Fixed (64)
 
 **ai**
 
+- no reutilizar la clave guardada al probar otra IA (`fb53df5`, 2026-12-04)
 - "carrete"/"bobina" faltaban en NON_CORE_HINTS del router (`0428b19`, 2026-08-13)
 - las preguntas rápidas se borraban al guardar la IA, y hueco del panel (`a4f62a8`, 2026-08-12)
 - interruptor de acciones en la interfaz, escenas y guardado de preguntas (`5873e91`, 2026-08-12)
@@ -243,6 +244,10 @@ Groups the commit messages (270 changes, up to `69ffbe1`, 2026-11-30) by version
 - vigilancia del WebSocket de placas FluidNC sin cierre de socket (`c919c48`, 2026-11-10)
 - "Encender láser" dispara de verdad en modo láser ($32=1) (`c22bedb`, 2026-10-22)
 - track SD and external jobs reliably (`86f3e4c`, 2026-10-05)
+
+**mantenimiento**
+
+- reintentos con espera exponencial para no agotar la cuota (`24af12f`, 2026-12-04)
 
 **security**
 
@@ -320,7 +325,7 @@ Groups the commit messages (270 changes, up to `69ffbe1`, 2026-11-30) by version
 - center printer MCU metrics (`481227f`, 2026-07-16)
 - refresh light theme palette (`ee1fea2`, 2026-07-16)
 
-### Documentation (15)
+### Documentation (16)
 
 **firmware**
 
@@ -328,6 +333,7 @@ Groups the commit messages (270 changes, up to `69ffbe1`, 2026-11-30) by version
 
 **General**
 
+- Marlin ya migrada a la ficha unificada (.dev-card) (`5d39204`, 2026-12-04)
 - AGENTS.md solo con lo tecnico; las notas personales salen del repo (`6981439`, 2026-10-19)
 - correct minimum Python version to 3.9 (`358998a`, 2026-10-05)
 - mark last-admin protection implemented (`d31a010`, 2026-10-03)
@@ -388,10 +394,18 @@ Groups the commit messages (270 changes, up to `69ffbe1`, 2026-11-30) by version
 - sube Matriz LED a v0.2.0 en el catálogo de plugins (`c175ea5`, 2026-08-02)
 - begin 1.2.0 alpha cycle (`2d2856e`, 2026-07-16)
 
-### Other (18)
+### Other (26)
 
 **General**
 
+- Separate site/brand docs into nopal-site; remove internal docs from distribution (`b1b8597`, 2026-12-07)
+- Re-add custom domain nopal.world to trigger HTTPS issuance (`fd98952`, 2026-12-02)
+- Remove custom domain to reset stuck HTTPS provisioning (`6473297`, 2026-12-02)
+- Point hreflang alternates to nopal.world custom domain (`535750a`, 2026-12-02)
+- Add custom domain nopal.world for GitHub Pages (`4bc76a9`, 2026-12-02)
+- Sitio: el inicio anuncia los 5 idiomas de la interfaz (`c6549c6`, 2026-12-01)
+- Sitio: contador de visitas sin cookies (`122e95e`, 2026-11-30)
+- Sitio: compatibilidad confirmada y firmware M+X (`fb5b0bc`, 2026-11-30)
 - i18n: regenera pt-BR, fr y de (claves de usuarios y atrasadas); caché v9 (`546de48`, 2026-11-10)
 - Catálogo: Control por voz 0.1.1 (`3159754`, 2026-11-10)
 - Catálogo: añade el plugin Control por voz (`759614a`, 2026-11-10)

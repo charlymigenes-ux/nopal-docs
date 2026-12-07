@@ -1,7 +1,7 @@
 ---
 title: Cámaras: API
 status: draft
-verified_against: "nopal-plugin-camera-viewer@28737a7 (1.4.0) · nopal@69ffbe1"
+verified_against: "nopal-plugin-camera-viewer@28737a7 (1.4.0) · nopal@93ee2d1"
 generated: true
 ---
 

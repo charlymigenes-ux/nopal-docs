@@ -4,7 +4,7 @@ sidebar_label: Materiales
 audience: user
 type: reference
 status: implemented
-verified_against: "nopal@69ffbe1; nopal-plugin-spoolman@41201f7"
+verified_against: "nopal@93ee2d1; nopal-plugin-spoolman@41201f7"
 generated: true
 plugin_id: spoolman
 plugin_version: "0.3.0"
@@ -14,7 +14,7 @@ plugin_version: "0.3.0"
 
 :::note
 Página **generada** automáticamente. No la edites a mano: corrige la fuente y vuelve a generar.
-Fuentes: `nopal-plugin.json`, código del plugin y `plugin_catalog.json` (`nopal-plugin-spoolman@41201f7`, `nopal@69ffbe1`).
+Fuentes: `nopal-plugin.json`, código del plugin y `plugin_catalog.json` (`nopal-plugin-spoolman@41201f7`, `nopal@93ee2d1`).
 :::
 
 Conecta NOPAL con un servidor Spoolman para ver tu inventario real de spools de filamento, asignarlos a tus impresoras Klipper y usar sus costos reales en el Cotizador.

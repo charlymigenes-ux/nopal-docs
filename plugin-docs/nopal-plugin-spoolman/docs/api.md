@@ -1,7 +1,7 @@
 ---
 title: Materiales: API
 status: draft
-verified_against: "nopal-plugin-spoolman@41201f7 (0.3.0) · nopal@69ffbe1"
+verified_against: "nopal-plugin-spoolman@41201f7 (0.3.0) · nopal@93ee2d1"
 generated: true
 ---
 

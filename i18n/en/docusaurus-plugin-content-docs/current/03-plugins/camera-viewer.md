@@ -4,7 +4,7 @@ sidebar_label: Cámaras
 audience: user
 type: reference
 status: implemented
-verified_against: "nopal@69ffbe1; nopal-plugin-camera-viewer@28737a7"
+verified_against: "nopal@93ee2d1; nopal-plugin-camera-viewer@28737a7"
 generated: true
 plugin_id: camera-viewer
 plugin_version: "1.4.0"
@@ -15,7 +15,7 @@ source_commit: "28737a7"
 
 :::note
 This page is **generated** automatically. Do not edit it by hand: fix the source and regenerate.
-Sources: `nopal-plugin.json`, plugin code and `plugin_catalog.json` (`nopal-plugin-camera-viewer@28737a7`, `nopal@69ffbe1`).
+Sources: `nopal-plugin.json`, plugin code and `plugin_catalog.json` (`nopal-plugin-camera-viewer@28737a7`, `nopal@93ee2d1`).
 :::
 
 Agrega cámaras por URL de stream MJPEG, ONVIF o webcam USB, y míralas en vivo desde el panel.

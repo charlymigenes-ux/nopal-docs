@@ -4,17 +4,17 @@ sidebar_label: Plugin matrix
 audience: reference
 type: reference
 status: implemented
-verified_against: "nopal@69ffbe1 (2026-11-30)"
+verified_against: "nopal@93ee2d1 (2026-12-07)"
 generated: true
 sidebar_position: 1
-source_commit: "69ffbe1"
+source_commit: "93ee2d1"
 ---
 
 # Plugin matrix
 
 :::note
 This page is **generated** automatically. Do not edit it by hand: fix the source and regenerate.
-Verified against `nopal@69ffbe1` (2026-11-30).
+Verified against `nopal@93ee2d1` (2026-12-07).
 :::
 
 Official plugins, with the data from their `nopal-plugin.json` manifest.

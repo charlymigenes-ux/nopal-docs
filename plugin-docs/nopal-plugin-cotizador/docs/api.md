@@ -1,7 +1,7 @@
 ---
 title: Cotizador: API
 status: draft
-verified_against: "nopal-plugin-cotizador@cb06264 (1.1.0) · nopal@69ffbe1"
+verified_against: "nopal-plugin-cotizador@cb06264 (1.1.0) · nopal@93ee2d1"
 generated: true
 ---
 
